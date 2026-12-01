@@ -116,3 +116,31 @@ Skills Practiced
 
 Project: Proxmox Virtualization & Server Management Lab
 Author: İsa Demirtaş
+
+
+## Proje Görselleri
+
+### Proxmox VE
+![Proxmox Dashboard](01-proxmox-dashboard.png)
+
+### Sanal Makineler
+![Windows Server VM](02-virtual-machines.png)
+
+![Ubuntu Server VM](03-virtual-machines.png)
+
+### Windows Server
+![Windows Server](04-windows-server.png)
+
+![Windows Server Hardware](05-windows-hardware.png)
+
+### Virtual Network
+![Proxmox Network](06-proxmox-network.png)
+
+### pfSense
+![pfSense Interfaces](07-pfsense-interfaces.png)
+
+### Snapshot
+![Snapshot](08-snapshot.png)
+
+### Backup
+![Backup Success](09-backup-success.png)
